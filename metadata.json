@@ -1,0 +1,6 @@
+{
+  "name": "CareerCompass AI",
+  "description": "AI-powered career guidance platform helping students discover personalized career paths, learning roadmaps, and mentorship.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
